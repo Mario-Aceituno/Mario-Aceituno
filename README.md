@@ -5,14 +5,6 @@
 Estudiante de la carrera Informática Administrativa, apasionado por crear experiencias digitales atractivas y funcionales. Me especializo en desarrollo full-stack con JavaScript, transformando ideas en soluciones visuales impactantes mientras aprendo constantemente en el proceso.
 
 
-const developer = {
-    nombre: "Mario Aceituno",
-    rol: "Estudiante, Desarrollador Web Full-Stack",
-    ubicación: "Honduras",
-    enfoque: "Crear interfaces bonitas + funcionales",
-    aprendizaje: "constante y en evolución"
-};
-
 ## 🛠️ Stack Tecnológico
 
 **Frontend**
